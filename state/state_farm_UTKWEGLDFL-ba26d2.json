@@ -1,0 +1,12 @@
+{
+  "token": "UTKWEGLDFL-ba26d2",
+  "address": "erd1qqqqqqqqqqqqqpgq4acurmluezvmhna8tztgcrnwh0l70a2wkp2sfh6jkp",
+  "farmTokenSupply": 9258680587139860760949,
+  "farmingTokenReserve": 0,
+  "rewardReserve": 46155572214386367363911561105,
+  "farmTokenId": "55544b5745474c44464c2d626132366432",
+  "farmingTokenId": "55544b5745474c442d633936306431",
+  "rewardTokenId": "4d45582d343535633537",
+  "state": 1,
+  "pairContractManagedAddress": "000000000000000005007fc4262d49ee595e0489a1f4b444f03d5be143b25483"
+}

@@ -1,0 +1,229 @@
+2025-08-28 14:34:44,230 - utils.contract_data_fetchers - ERROR : View name not registered in FarmContractDataFetcher
+2025-08-28 14:34:44,231 - utils.contract_data_fetchers - ERROR : View name not registered in FarmContractDataFetcher
+2025-08-28 14:34:44,232 - utils.contract_data_fetchers - ERROR : View name not registered in FarmContractDataFetcher
+2025-09-11 11:56:11,488 - __main__ - INFO : Starting guild unbound token update process
+2025-09-11 11:56:11,488 - __main__ - INFO : Processing UTKFARM-082ede with guild address erd1qqqqqqqqqqqqqpgqcavlpukv9a2r3r3l02p3xqvega2hem73hu4qfm5m4m
+2025-09-11 11:56:11,489 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqcavlpukv9a2r3r3l02p3xqvega2hem73hu4qfm5m4m
+2025-09-11 11:56:11,489 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqcavlpukv9a2r3r3l02p3xqvega2hem73hu4qfm5m4m: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,489 - __main__ - INFO : Updated UTKFARM-082ede: unbound_token = ''
+2025-09-11 11:56:11,489 - __main__ - INFO : Processing UTKFARM-113acc with guild address erd1qqqqqqqqqqqqqpgqlfc8n0ddkld099unxt48smfdupzxru89hu4q0djalt
+2025-09-11 11:56:11,489 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqlfc8n0ddkld099unxt48smfdupzxru89hu4q0djalt
+2025-09-11 11:56:11,489 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqlfc8n0ddkld099unxt48smfdupzxru89hu4q0djalt: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,489 - __main__ - INFO : Updated UTKFARM-113acc: unbound_token = ''
+2025-09-11 11:56:11,489 - __main__ - INFO : Processing UTKFARM-1b0beb with guild address erd1qqqqqqqqqqqqqpgq7h7w9gz03ajha3mjrvsyvy4539rqf4cvhu4q3c2yuu
+2025-09-11 11:56:11,489 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7h7w9gz03ajha3mjrvsyvy4539rqf4cvhu4q3c2yuu
+2025-09-11 11:56:11,489 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq7h7w9gz03ajha3mjrvsyvy4539rqf4cvhu4q3c2yuu: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,489 - __main__ - INFO : Updated UTKFARM-1b0beb: unbound_token = ''
+2025-09-11 11:56:11,489 - __main__ - INFO : Processing UTKFARM-1d2b16 with guild address erd1qqqqqqqqqqqqqpgqkqlyfuuxz5d5t09rw4frzzdwvqclge9chu4qy54syx
+2025-09-11 11:56:11,489 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqkqlyfuuxz5d5t09rw4frzzdwvqclge9chu4qy54syx
+2025-09-11 11:56:11,489 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqkqlyfuuxz5d5t09rw4frzzdwvqclge9chu4qy54syx: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,489 - __main__ - INFO : Updated UTKFARM-1d2b16: unbound_token = ''
+2025-09-11 11:56:11,490 - __main__ - INFO : Processing UTKFARM-1e004c with guild address erd1qqqqqqqqqqqqqpgqee3q07j6znps9hak0rkjw5mp2tljk0gmhu4qzeql9r
+2025-09-11 11:56:11,490 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqee3q07j6znps9hak0rkjw5mp2tljk0gmhu4qzeql9r
+2025-09-11 11:56:11,490 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqee3q07j6znps9hak0rkjw5mp2tljk0gmhu4qzeql9r: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,490 - __main__ - INFO : Updated UTKFARM-1e004c: unbound_token = ''
+2025-09-11 11:56:11,490 - __main__ - INFO : Processing UTKFARM-1fdca9 with guild address erd1qqqqqqqqqqqqqpgqmggdgun7g30dee63uvaecf2lzzlj6vwshu4qd5yfak
+2025-09-11 11:56:11,490 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqmggdgun7g30dee63uvaecf2lzzlj6vwshu4qd5yfak
+2025-09-11 11:56:11,490 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqmggdgun7g30dee63uvaecf2lzzlj6vwshu4qd5yfak: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,490 - __main__ - INFO : Updated UTKFARM-1fdca9: unbound_token = ''
+2025-09-11 11:56:11,490 - __main__ - INFO : Processing UTKFARM-21e146 with guild address erd1qqqqqqqqqqqqqpgq2xgkkzpn3u6udkd8n5cpgp2uyryhge89hu4q7c8mk8
+2025-09-11 11:56:11,490 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq2xgkkzpn3u6udkd8n5cpgp2uyryhge89hu4q7c8mk8
+2025-09-11 11:56:11,490 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq2xgkkzpn3u6udkd8n5cpgp2uyryhge89hu4q7c8mk8: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,490 - __main__ - INFO : Updated UTKFARM-21e146: unbound_token = ''
+2025-09-11 11:56:11,490 - __main__ - INFO : Processing UTKFARM-228058 with guild address erd1qqqqqqqqqqqqqpgq5wsf5e5fxac6eckqm8pq2ekflj43f98yhu4qsaevuj
+2025-09-11 11:56:11,490 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq5wsf5e5fxac6eckqm8pq2ekflj43f98yhu4qsaevuj
+2025-09-11 11:56:11,490 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq5wsf5e5fxac6eckqm8pq2ekflj43f98yhu4qsaevuj: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,490 - __main__ - INFO : Updated UTKFARM-228058: unbound_token = ''
+2025-09-11 11:56:11,490 - __main__ - INFO : Processing UTKFARM-36308a with guild address erd1qqqqqqqqqqqqqpgq3x9w9k9kwx25qnhurhlyexjz7txayykqhu4qq2yr5l
+2025-09-11 11:56:11,490 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq3x9w9k9kwx25qnhurhlyexjz7txayykqhu4qq2yr5l
+2025-09-11 11:56:11,490 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq3x9w9k9kwx25qnhurhlyexjz7txayykqhu4qq2yr5l: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,491 - __main__ - INFO : Updated UTKFARM-36308a: unbound_token = ''
+2025-09-11 11:56:11,491 - __main__ - INFO : Processing UTKFARM-3e01e4 with guild address erd1qqqqqqqqqqqqqpgq4964nkenmm5r9jc6799k3k75uud57mrshu4qp6a5q4
+2025-09-11 11:56:11,491 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq4964nkenmm5r9jc6799k3k75uud57mrshu4qp6a5q4
+2025-09-11 11:56:11,491 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq4964nkenmm5r9jc6799k3k75uud57mrshu4qp6a5q4: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,491 - __main__ - INFO : Updated UTKFARM-3e01e4: unbound_token = ''
+2025-09-11 11:56:11,491 - __main__ - INFO : Processing UTKFARM-3fdc7f with guild address erd1qqqqqqqqqqqqqpgq7spdqeqzn6xx3h38vdhg25uw5nx9wduthu4q73z046
+2025-09-11 11:56:11,491 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7spdqeqzn6xx3h38vdhg25uw5nx9wduthu4q73z046
+2025-09-11 11:56:11,491 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq7spdqeqzn6xx3h38vdhg25uw5nx9wduthu4q73z046: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,491 - __main__ - INFO : Updated UTKFARM-3fdc7f: unbound_token = ''
+2025-09-11 11:56:11,491 - __main__ - INFO : Processing UTKFARM-41c742 with guild address erd1qqqqqqqqqqqqqpgqe3mpm0gr432zcss0g9sygxcehyr2ms5mhu4q92ppl4
+2025-09-11 11:56:11,491 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqe3mpm0gr432zcss0g9sygxcehyr2ms5mhu4q92ppl4
+2025-09-11 11:56:11,491 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqe3mpm0gr432zcss0g9sygxcehyr2ms5mhu4q92ppl4: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,491 - __main__ - INFO : Updated UTKFARM-41c742: unbound_token = ''
+2025-09-11 11:56:11,491 - __main__ - INFO : Processing UTKFARM-48318a with guild address erd1qqqqqqqqqqqqqpgqqs36fq40rqa79cnxc2qvuhxl4du4pwzuhu4q43uear
+2025-09-11 11:56:11,491 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqqs36fq40rqa79cnxc2qvuhxl4du4pwzuhu4q43uear
+2025-09-11 11:56:11,491 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqqs36fq40rqa79cnxc2qvuhxl4du4pwzuhu4q43uear: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,491 - __main__ - INFO : Updated UTKFARM-48318a: unbound_token = ''
+2025-09-11 11:56:11,491 - __main__ - INFO : Processing UTKFARM-48a255 with guild address erd1qqqqqqqqqqqqqpgqymxhyg46rkqy3h5mkr9yvg5cmmmrd57phu4q6296au
+2025-09-11 11:56:11,492 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqymxhyg46rkqy3h5mkr9yvg5cmmmrd57phu4q6296au
+2025-09-11 11:56:11,492 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqymxhyg46rkqy3h5mkr9yvg5cmmmrd57phu4q6296au: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,492 - __main__ - INFO : Updated UTKFARM-48a255: unbound_token = ''
+2025-09-11 11:56:11,492 - __main__ - INFO : Processing UTKFARM-49bd29 with guild address erd1qqqqqqqqqqqqqpgq7xv558yv96gmwv6jku47cf647w4sk3c0hu4q7q0t6h
+2025-09-11 11:56:11,492 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7xv558yv96gmwv6jku47cf647w4sk3c0hu4q7q0t6h
+2025-09-11 11:56:11,492 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq7xv558yv96gmwv6jku47cf647w4sk3c0hu4q7q0t6h: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,492 - __main__ - INFO : Updated UTKFARM-49bd29: unbound_token = ''
+2025-09-11 11:56:11,492 - __main__ - INFO : Processing UTKFARM-675056 with guild address UTKFARM-675056
+2025-09-11 11:56:11,492 - __main__ - WARNING : Invalid guild address (token identifier): UTKFARM-675056
+2025-09-11 11:56:11,492 - __main__ - INFO : Updated UTKFARM-675056: unbound_token = ''
+2025-09-11 11:56:11,492 - __main__ - INFO : Processing UTKFARM-761aad with guild address erd1qqqqqqqqqqqqqpgq87e8y3l48ezdv8tt8kmx5cep7c2a5hy5hu4qzwzv4g
+2025-09-11 11:56:11,492 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq87e8y3l48ezdv8tt8kmx5cep7c2a5hy5hu4qzwzv4g
+2025-09-11 11:56:11,492 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq87e8y3l48ezdv8tt8kmx5cep7c2a5hy5hu4qzwzv4g: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,492 - __main__ - INFO : Updated UTKFARM-761aad: unbound_token = ''
+2025-09-11 11:56:11,492 - __main__ - INFO : Processing UTKFARM-9994ce with guild address erd1qqqqqqqqqqqqqpgq7x99xy0gh4dd9d762hhd00zqu4lch03hhu4qu6x5j9
+2025-09-11 11:56:11,492 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7x99xy0gh4dd9d762hhd00zqu4lch03hhu4qu6x5j9
+2025-09-11 11:56:11,492 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq7x99xy0gh4dd9d762hhd00zqu4lch03hhu4qu6x5j9: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,492 - __main__ - INFO : Updated UTKFARM-9994ce: unbound_token = ''
+2025-09-11 11:56:11,493 - __main__ - INFO : Processing UTKFARM-a2d86b with guild address erd1qqqqqqqqqqqqqpgqltmhca3gpkkyr4qnmlq42tf0rgah5g8hhu4q42k5tc
+2025-09-11 11:56:11,493 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqltmhca3gpkkyr4qnmlq42tf0rgah5g8hhu4q42k5tc
+2025-09-11 11:56:11,493 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqltmhca3gpkkyr4qnmlq42tf0rgah5g8hhu4q42k5tc: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,493 - __main__ - INFO : Updated UTKFARM-a2d86b: unbound_token = ''
+2025-09-11 11:56:11,493 - __main__ - INFO : Processing UTKFARM-a6c002 with guild address erd1qqqqqqqqqqqqqpgqa0dn0alcymldqdhepluxs659r90qaszvhu4q489f0k
+2025-09-11 11:56:11,493 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqa0dn0alcymldqdhepluxs659r90qaszvhu4q489f0k
+2025-09-11 11:56:11,493 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqa0dn0alcymldqdhepluxs659r90qaszvhu4q489f0k: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,493 - __main__ - INFO : Updated UTKFARM-a6c002: unbound_token = ''
+2025-09-11 11:56:11,493 - __main__ - INFO : Processing UTKFARM-ac1996 with guild address erd1qqqqqqqqqqqqqpgqux9catgk6ca3yqlrsmp53zlya2gal4mrhu4qzqp6eg
+2025-09-11 11:56:11,493 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqux9catgk6ca3yqlrsmp53zlya2gal4mrhu4qzqp6eg
+2025-09-11 11:56:11,493 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqux9catgk6ca3yqlrsmp53zlya2gal4mrhu4qzqp6eg: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,493 - __main__ - INFO : Updated UTKFARM-ac1996: unbound_token = ''
+2025-09-11 11:56:11,493 - __main__ - INFO : Processing UTKFARM-c13985 with guild address erd1qqqqqqqqqqqqqpgqxlrf30uq3hyve5myvfa8gazndmu6amgkhu4qhkpewf
+2025-09-11 11:56:11,493 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqxlrf30uq3hyve5myvfa8gazndmu6amgkhu4qhkpewf
+2025-09-11 11:56:11,493 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqxlrf30uq3hyve5myvfa8gazndmu6amgkhu4qhkpewf: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,493 - __main__ - INFO : Updated UTKFARM-c13985: unbound_token = ''
+2025-09-11 11:56:11,493 - __main__ - INFO : Processing UTKFARM-d24faa with guild address erd1qqqqqqqqqqqqqpgqr73ryeqc7gdw4qwhd8wq7mdaje997jsahu4qd4mp5s
+2025-09-11 11:56:11,493 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqr73ryeqc7gdw4qwhd8wq7mdaje997jsahu4qd4mp5s
+2025-09-11 11:56:11,493 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqr73ryeqc7gdw4qwhd8wq7mdaje997jsahu4qd4mp5s: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,493 - __main__ - INFO : Updated UTKFARM-d24faa: unbound_token = ''
+2025-09-11 11:56:11,493 - __main__ - INFO : Processing UTKFARM-d9ed67 with guild address erd1qqqqqqqqqqqqqpgqtasxva48cjz2yvhlku2c49cn2nxenta3hu4qlujxau
+2025-09-11 11:56:11,494 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqtasxva48cjz2yvhlku2c49cn2nxenta3hu4qlujxau
+2025-09-11 11:56:11,494 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqtasxva48cjz2yvhlku2c49cn2nxenta3hu4qlujxau: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,494 - __main__ - INFO : Updated UTKFARM-d9ed67: unbound_token = ''
+2025-09-11 11:56:11,494 - __main__ - INFO : Processing UTKFARM-e624bc with guild address erd1qqqqqqqqqqqqqpgq2kwtwtlcv297v45kqakyl0x8ddytvv9dhu4qzprdfk
+2025-09-11 11:56:11,494 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq2kwtwtlcv297v45kqakyl0x8ddytvv9dhu4qzprdfk
+2025-09-11 11:56:11,494 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq2kwtwtlcv297v45kqakyl0x8ddytvv9dhu4qzprdfk: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,494 - __main__ - INFO : Updated UTKFARM-e624bc: unbound_token = ''
+2025-09-11 11:56:11,494 - __main__ - INFO : Processing UTKFARM-ea56a3 with guild address erd1qqqqqqqqqqqqqpgqfqlc4mfdwh3a6eky3g067dveu885urjjhu4qat84ed
+2025-09-11 11:56:11,494 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqfqlc4mfdwh3a6eky3g067dveu885urjjhu4qat84ed
+2025-09-11 11:56:11,494 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgqfqlc4mfdwh3a6eky3g067dveu885urjjhu4qat84ed: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,494 - __main__ - INFO : Updated UTKFARM-ea56a3: unbound_token = ''
+2025-09-11 11:56:11,494 - __main__ - INFO : Processing UTKFARM-ec0707 with guild address erd1qqqqqqqqqqqqqpgq5lls0pan3ztw0c3m59j2ys6x2pam8kqwhu4q2lcqa2
+2025-09-11 11:56:11,494 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq5lls0pan3ztw0c3m59j2ys6x2pam8kqwhu4q2lcqa2
+2025-09-11 11:56:11,494 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq5lls0pan3ztw0c3m59j2ys6x2pam8kqwhu4q2lcqa2: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,494 - __main__ - INFO : Updated UTKFARM-ec0707: unbound_token = ''
+2025-09-11 11:56:11,494 - __main__ - INFO : Processing UTKFARM-fb9f70 with guild address erd1qqqqqqqqqqqqqpgq7n4kg0esys6h4ldh0pnfr59h98qmgepvhu4qztknw9
+2025-09-11 11:56:11,494 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7n4kg0esys6h4ldh0pnfr59h98qmgepvhu4qztknw9
+2025-09-11 11:56:11,494 - __main__ - ERROR : Error querying guild erd1qqqqqqqqqqqqqpgq7n4kg0esys6h4ldh0pnfr59h98qmgepvhu4qztknw9: Bad pubkey length: actual = 62, expected = 32
+2025-09-11 11:56:11,495 - __main__ - INFO : Updated UTKFARM-fb9f70: unbound_token = ''
+2025-09-11 11:56:11,496 - __main__ - INFO : Successfully updated 28 guild entries
+2025-09-11 11:57:31,682 - __main__ - INFO : Starting guild unbound token update process
+2025-09-11 11:57:31,683 - __main__ - INFO : Processing UTKFARM-082ede with guild address erd1qqqqqqqqqqqqqpgqcavlpukv9a2r3r3l02p3xqvega2hem73hu4qfm5m4m
+2025-09-11 11:57:31,683 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqcavlpukv9a2r3r3l02p3xqvega2hem73hu4qfm5m4m
+2025-09-11 11:57:32,173 - __main__ - INFO : Found unbound token: UTKUNBND-082ede for guild erd1qqqqqqqqqqqqqpgqcavlpukv9a2r3r3l02p3xqvega2hem73hu4qfm5m4m
+2025-09-11 11:57:32,174 - __main__ - INFO : Updated UTKFARM-082ede: unbound_token = 'UTKUNBND-082ede'
+2025-09-11 11:57:32,174 - __main__ - INFO : Processing UTKFARM-113acc with guild address erd1qqqqqqqqqqqqqpgqlfc8n0ddkld099unxt48smfdupzxru89hu4q0djalt
+2025-09-11 11:57:32,174 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqlfc8n0ddkld099unxt48smfdupzxru89hu4q0djalt
+2025-09-11 11:57:32,644 - __main__ - INFO : Found unbound token: UTKUNBND-23ed2b for guild erd1qqqqqqqqqqqqqpgqlfc8n0ddkld099unxt48smfdupzxru89hu4q0djalt
+2025-09-11 11:57:32,644 - __main__ - INFO : Updated UTKFARM-113acc: unbound_token = 'UTKUNBND-23ed2b'
+2025-09-11 11:57:32,644 - __main__ - INFO : Processing UTKFARM-1b0beb with guild address erd1qqqqqqqqqqqqqpgq7h7w9gz03ajha3mjrvsyvy4539rqf4cvhu4q3c2yuu
+2025-09-11 11:57:32,644 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7h7w9gz03ajha3mjrvsyvy4539rqf4cvhu4q3c2yuu
+2025-09-11 11:57:33,199 - __main__ - INFO : Found unbound token: UTKUNBND-1b0beb for guild erd1qqqqqqqqqqqqqpgq7h7w9gz03ajha3mjrvsyvy4539rqf4cvhu4q3c2yuu
+2025-09-11 11:57:33,199 - __main__ - INFO : Updated UTKFARM-1b0beb: unbound_token = 'UTKUNBND-1b0beb'
+2025-09-11 11:57:33,199 - __main__ - INFO : Processing UTKFARM-1d2b16 with guild address erd1qqqqqqqqqqqqqpgqkqlyfuuxz5d5t09rw4frzzdwvqclge9chu4qy54syx
+2025-09-11 11:57:33,199 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqkqlyfuuxz5d5t09rw4frzzdwvqclge9chu4qy54syx
+2025-09-11 11:57:33,803 - __main__ - INFO : Found unbound token: UTKUNBND-5a0e31 for guild erd1qqqqqqqqqqqqqpgqkqlyfuuxz5d5t09rw4frzzdwvqclge9chu4qy54syx
+2025-09-11 11:57:33,804 - __main__ - INFO : Updated UTKFARM-1d2b16: unbound_token = 'UTKUNBND-5a0e31'
+2025-09-11 11:57:33,804 - __main__ - INFO : Processing UTKFARM-1e004c with guild address erd1qqqqqqqqqqqqqpgqee3q07j6znps9hak0rkjw5mp2tljk0gmhu4qzeql9r
+2025-09-11 11:57:33,804 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqee3q07j6znps9hak0rkjw5mp2tljk0gmhu4qzeql9r
+2025-09-11 11:57:34,402 - __main__ - INFO : Found unbound token: UTKUNBND-1e004c for guild erd1qqqqqqqqqqqqqpgqee3q07j6znps9hak0rkjw5mp2tljk0gmhu4qzeql9r
+2025-09-11 11:57:34,402 - __main__ - INFO : Updated UTKFARM-1e004c: unbound_token = 'UTKUNBND-1e004c'
+2025-09-11 11:57:34,403 - __main__ - INFO : Processing UTKFARM-1fdca9 with guild address erd1qqqqqqqqqqqqqpgqmggdgun7g30dee63uvaecf2lzzlj6vwshu4qd5yfak
+2025-09-11 11:57:34,403 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqmggdgun7g30dee63uvaecf2lzzlj6vwshu4qd5yfak
+2025-09-11 11:57:35,190 - __main__ - INFO : Found unbound token: UTKUNBND-1fdca9 for guild erd1qqqqqqqqqqqqqpgqmggdgun7g30dee63uvaecf2lzzlj6vwshu4qd5yfak
+2025-09-11 11:57:35,191 - __main__ - INFO : Updated UTKFARM-1fdca9: unbound_token = 'UTKUNBND-1fdca9'
+2025-09-11 11:57:35,191 - __main__ - INFO : Processing UTKFARM-21e146 with guild address erd1qqqqqqqqqqqqqpgq2xgkkzpn3u6udkd8n5cpgp2uyryhge89hu4q7c8mk8
+2025-09-11 11:57:35,191 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq2xgkkzpn3u6udkd8n5cpgp2uyryhge89hu4q7c8mk8
+2025-09-11 11:57:36,035 - __main__ - INFO : Found unbound token: UTKUNBND-21e146 for guild erd1qqqqqqqqqqqqqpgq2xgkkzpn3u6udkd8n5cpgp2uyryhge89hu4q7c8mk8
+2025-09-11 11:57:36,035 - __main__ - INFO : Updated UTKFARM-21e146: unbound_token = 'UTKUNBND-21e146'
+2025-09-11 11:57:36,035 - __main__ - INFO : Processing UTKFARM-228058 with guild address erd1qqqqqqqqqqqqqpgq5wsf5e5fxac6eckqm8pq2ekflj43f98yhu4qsaevuj
+2025-09-11 11:57:36,035 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq5wsf5e5fxac6eckqm8pq2ekflj43f98yhu4qsaevuj
+2025-09-11 11:57:37,197 - __main__ - INFO : Found unbound token: UTKUNBND-228058 for guild erd1qqqqqqqqqqqqqpgq5wsf5e5fxac6eckqm8pq2ekflj43f98yhu4qsaevuj
+2025-09-11 11:57:37,198 - __main__ - INFO : Updated UTKFARM-228058: unbound_token = 'UTKUNBND-228058'
+2025-09-11 11:57:37,198 - __main__ - INFO : Processing UTKFARM-36308a with guild address erd1qqqqqqqqqqqqqpgq3x9w9k9kwx25qnhurhlyexjz7txayykqhu4qq2yr5l
+2025-09-11 11:57:37,198 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq3x9w9k9kwx25qnhurhlyexjz7txayykqhu4qq2yr5l
+2025-09-11 11:57:37,674 - __main__ - INFO : Found unbound token: UTKUNBND-36308a for guild erd1qqqqqqqqqqqqqpgq3x9w9k9kwx25qnhurhlyexjz7txayykqhu4qq2yr5l
+2025-09-11 11:57:37,674 - __main__ - INFO : Updated UTKFARM-36308a: unbound_token = 'UTKUNBND-36308a'
+2025-09-11 11:57:37,674 - __main__ - INFO : Processing UTKFARM-3e01e4 with guild address erd1qqqqqqqqqqqqqpgq4964nkenmm5r9jc6799k3k75uud57mrshu4qp6a5q4
+2025-09-11 11:57:37,674 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq4964nkenmm5r9jc6799k3k75uud57mrshu4qp6a5q4
+2025-09-11 11:57:38,104 - __main__ - INFO : Found unbound token: UTKUNBND-3e01e4 for guild erd1qqqqqqqqqqqqqpgq4964nkenmm5r9jc6799k3k75uud57mrshu4qp6a5q4
+2025-09-11 11:57:38,105 - __main__ - INFO : Updated UTKFARM-3e01e4: unbound_token = 'UTKUNBND-3e01e4'
+2025-09-11 11:57:38,105 - __main__ - INFO : Processing UTKFARM-3fdc7f with guild address erd1qqqqqqqqqqqqqpgq7spdqeqzn6xx3h38vdhg25uw5nx9wduthu4q73z046
+2025-09-11 11:57:38,105 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7spdqeqzn6xx3h38vdhg25uw5nx9wduthu4q73z046
+2025-09-11 11:57:38,628 - __main__ - INFO : Found unbound token: UTKUNBND-3fdc7f for guild erd1qqqqqqqqqqqqqpgq7spdqeqzn6xx3h38vdhg25uw5nx9wduthu4q73z046
+2025-09-11 11:57:38,628 - __main__ - INFO : Updated UTKFARM-3fdc7f: unbound_token = 'UTKUNBND-3fdc7f'
+2025-09-11 11:57:38,628 - __main__ - INFO : Processing UTKFARM-41c742 with guild address erd1qqqqqqqqqqqqqpgqe3mpm0gr432zcss0g9sygxcehyr2ms5mhu4q92ppl4
+2025-09-11 11:57:38,628 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqe3mpm0gr432zcss0g9sygxcehyr2ms5mhu4q92ppl4
+2025-09-11 11:57:39,163 - __main__ - INFO : Found unbound token: UTKUNBND-41c742 for guild erd1qqqqqqqqqqqqqpgqe3mpm0gr432zcss0g9sygxcehyr2ms5mhu4q92ppl4
+2025-09-11 11:57:39,164 - __main__ - INFO : Updated UTKFARM-41c742: unbound_token = 'UTKUNBND-41c742'
+2025-09-11 11:57:39,164 - __main__ - INFO : Processing UTKFARM-48318a with guild address erd1qqqqqqqqqqqqqpgqqs36fq40rqa79cnxc2qvuhxl4du4pwzuhu4q43uear
+2025-09-11 11:57:39,164 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqqs36fq40rqa79cnxc2qvuhxl4du4pwzuhu4q43uear
+2025-09-11 11:57:39,640 - __main__ - INFO : Found unbound token: UTKUNBND-48318a for guild erd1qqqqqqqqqqqqqpgqqs36fq40rqa79cnxc2qvuhxl4du4pwzuhu4q43uear
+2025-09-11 11:57:39,641 - __main__ - INFO : Updated UTKFARM-48318a: unbound_token = 'UTKUNBND-48318a'
+2025-09-11 11:57:39,641 - __main__ - INFO : Processing UTKFARM-48a255 with guild address erd1qqqqqqqqqqqqqpgqymxhyg46rkqy3h5mkr9yvg5cmmmrd57phu4q6296au
+2025-09-11 11:57:39,641 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqymxhyg46rkqy3h5mkr9yvg5cmmmrd57phu4q6296au
+2025-09-11 11:57:40,099 - __main__ - INFO : Found unbound token: UTKUNBND-48a255 for guild erd1qqqqqqqqqqqqqpgqymxhyg46rkqy3h5mkr9yvg5cmmmrd57phu4q6296au
+2025-09-11 11:57:40,100 - __main__ - INFO : Updated UTKFARM-48a255: unbound_token = 'UTKUNBND-48a255'
+2025-09-11 11:57:40,100 - __main__ - INFO : Processing UTKFARM-49bd29 with guild address erd1qqqqqqqqqqqqqpgq7xv558yv96gmwv6jku47cf647w4sk3c0hu4q7q0t6h
+2025-09-11 11:57:40,100 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7xv558yv96gmwv6jku47cf647w4sk3c0hu4q7q0t6h
+2025-09-11 11:57:40,613 - __main__ - INFO : Found unbound token: UTKUNBND-49bd29 for guild erd1qqqqqqqqqqqqqpgq7xv558yv96gmwv6jku47cf647w4sk3c0hu4q7q0t6h
+2025-09-11 11:57:40,614 - __main__ - INFO : Updated UTKFARM-49bd29: unbound_token = 'UTKUNBND-49bd29'
+2025-09-11 11:57:40,614 - __main__ - INFO : Processing UTKFARM-675056 with guild address UTKFARM-675056
+2025-09-11 11:57:40,614 - __main__ - WARNING : Invalid guild address (token identifier): UTKFARM-675056
+2025-09-11 11:57:40,614 - __main__ - INFO : Updated UTKFARM-675056: unbound_token = ''
+2025-09-11 11:57:40,614 - __main__ - INFO : Processing UTKFARM-761aad with guild address erd1qqqqqqqqqqqqqpgq87e8y3l48ezdv8tt8kmx5cep7c2a5hy5hu4qzwzv4g
+2025-09-11 11:57:40,614 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq87e8y3l48ezdv8tt8kmx5cep7c2a5hy5hu4qzwzv4g
+2025-09-11 11:57:41,120 - __main__ - INFO : Found unbound token: UTKUNBND-761aad for guild erd1qqqqqqqqqqqqqpgq87e8y3l48ezdv8tt8kmx5cep7c2a5hy5hu4qzwzv4g
+2025-09-11 11:57:41,121 - __main__ - INFO : Updated UTKFARM-761aad: unbound_token = 'UTKUNBND-761aad'
+2025-09-11 11:57:41,121 - __main__ - INFO : Processing UTKFARM-9994ce with guild address erd1qqqqqqqqqqqqqpgq7x99xy0gh4dd9d762hhd00zqu4lch03hhu4qu6x5j9
+2025-09-11 11:57:41,121 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7x99xy0gh4dd9d762hhd00zqu4lch03hhu4qu6x5j9
+2025-09-11 11:57:41,638 - __main__ - INFO : Found unbound token: UTKUNBND-fa39bf for guild erd1qqqqqqqqqqqqqpgq7x99xy0gh4dd9d762hhd00zqu4lch03hhu4qu6x5j9
+2025-09-11 11:57:41,638 - __main__ - INFO : Updated UTKFARM-9994ce: unbound_token = 'UTKUNBND-fa39bf'
+2025-09-11 11:57:41,638 - __main__ - INFO : Processing UTKFARM-a2d86b with guild address erd1qqqqqqqqqqqqqpgqltmhca3gpkkyr4qnmlq42tf0rgah5g8hhu4q42k5tc
+2025-09-11 11:57:41,638 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqltmhca3gpkkyr4qnmlq42tf0rgah5g8hhu4q42k5tc
+2025-09-11 11:57:42,155 - __main__ - INFO : Found unbound token: UTKUNBND-a2d86b for guild erd1qqqqqqqqqqqqqpgqltmhca3gpkkyr4qnmlq42tf0rgah5g8hhu4q42k5tc
+2025-09-11 11:57:42,155 - __main__ - INFO : Updated UTKFARM-a2d86b: unbound_token = 'UTKUNBND-a2d86b'
+2025-09-11 11:57:42,155 - __main__ - INFO : Processing UTKFARM-a6c002 with guild address erd1qqqqqqqqqqqqqpgqa0dn0alcymldqdhepluxs659r90qaszvhu4q489f0k
+2025-09-11 11:57:42,155 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqa0dn0alcymldqdhepluxs659r90qaszvhu4q489f0k
+2025-09-11 11:57:42,604 - __main__ - INFO : Found unbound token: UTKUNBND-a6c002 for guild erd1qqqqqqqqqqqqqpgqa0dn0alcymldqdhepluxs659r90qaszvhu4q489f0k
+2025-09-11 11:57:42,605 - __main__ - INFO : Updated UTKFARM-a6c002: unbound_token = 'UTKUNBND-a6c002'
+2025-09-11 11:57:42,605 - __main__ - INFO : Processing UTKFARM-ac1996 with guild address erd1qqqqqqqqqqqqqpgqux9catgk6ca3yqlrsmp53zlya2gal4mrhu4qzqp6eg
+2025-09-11 11:57:42,605 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqux9catgk6ca3yqlrsmp53zlya2gal4mrhu4qzqp6eg
+2025-09-11 11:57:43,042 - __main__ - INFO : Found unbound token: UTKUNBND-ac1996 for guild erd1qqqqqqqqqqqqqpgqux9catgk6ca3yqlrsmp53zlya2gal4mrhu4qzqp6eg
+2025-09-11 11:57:43,043 - __main__ - INFO : Updated UTKFARM-ac1996: unbound_token = 'UTKUNBND-ac1996'
+2025-09-11 11:57:43,045 - __main__ - INFO : Processing UTKFARM-c13985 with guild address erd1qqqqqqqqqqqqqpgqxlrf30uq3hyve5myvfa8gazndmu6amgkhu4qhkpewf
+2025-09-11 11:57:43,045 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqxlrf30uq3hyve5myvfa8gazndmu6amgkhu4qhkpewf
+2025-09-11 11:57:43,559 - __main__ - INFO : Found unbound token: UTKUNBND-c13985 for guild erd1qqqqqqqqqqqqqpgqxlrf30uq3hyve5myvfa8gazndmu6amgkhu4qhkpewf
+2025-09-11 11:57:43,560 - __main__ - INFO : Updated UTKFARM-c13985: unbound_token = 'UTKUNBND-c13985'
+2025-09-11 11:57:43,560 - __main__ - INFO : Processing UTKFARM-d24faa with guild address erd1qqqqqqqqqqqqqpgqr73ryeqc7gdw4qwhd8wq7mdaje997jsahu4qd4mp5s
+2025-09-11 11:57:43,560 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqr73ryeqc7gdw4qwhd8wq7mdaje997jsahu4qd4mp5s
+2025-09-11 11:57:43,973 - __main__ - INFO : Found unbound token: UTKUNBND-d24faa for guild erd1qqqqqqqqqqqqqpgqr73ryeqc7gdw4qwhd8wq7mdaje997jsahu4qd4mp5s
+2025-09-11 11:57:43,973 - __main__ - INFO : Updated UTKFARM-d24faa: unbound_token = 'UTKUNBND-d24faa'
+2025-09-11 11:57:43,974 - __main__ - INFO : Processing UTKFARM-d9ed67 with guild address erd1qqqqqqqqqqqqqpgqtasxva48cjz2yvhlku2c49cn2nxenta3hu4qlujxau
+2025-09-11 11:57:43,974 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqtasxva48cjz2yvhlku2c49cn2nxenta3hu4qlujxau
+2025-09-11 11:57:44,491 - __main__ - INFO : Found unbound token: UTKUNBND-d9ed67 for guild erd1qqqqqqqqqqqqqpgqtasxva48cjz2yvhlku2c49cn2nxenta3hu4qlujxau
+2025-09-11 11:57:44,491 - __main__ - INFO : Updated UTKFARM-d9ed67: unbound_token = 'UTKUNBND-d9ed67'
+2025-09-11 11:57:44,491 - __main__ - INFO : Processing UTKFARM-e624bc with guild address erd1qqqqqqqqqqqqqpgq2kwtwtlcv297v45kqakyl0x8ddytvv9dhu4qzprdfk
+2025-09-11 11:57:44,491 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq2kwtwtlcv297v45kqakyl0x8ddytvv9dhu4qzprdfk
+2025-09-11 11:57:44,986 - __main__ - INFO : Found unbound token: UTKUNBND-e624bc for guild erd1qqqqqqqqqqqqqpgq2kwtwtlcv297v45kqakyl0x8ddytvv9dhu4qzprdfk
+2025-09-11 11:57:44,986 - __main__ - INFO : Updated UTKFARM-e624bc: unbound_token = 'UTKUNBND-e624bc'
+2025-09-11 11:57:44,987 - __main__ - INFO : Processing UTKFARM-ea56a3 with guild address erd1qqqqqqqqqqqqqpgqfqlc4mfdwh3a6eky3g067dveu885urjjhu4qat84ed
+2025-09-11 11:57:44,987 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgqfqlc4mfdwh3a6eky3g067dveu885urjjhu4qat84ed
+2025-09-11 11:57:45,420 - __main__ - INFO : Found unbound token: UTKUNBND-ea56a3 for guild erd1qqqqqqqqqqqqqpgqfqlc4mfdwh3a6eky3g067dveu885urjjhu4qat84ed
+2025-09-11 11:57:45,421 - __main__ - INFO : Updated UTKFARM-ea56a3: unbound_token = 'UTKUNBND-ea56a3'
+2025-09-11 11:57:45,421 - __main__ - INFO : Processing UTKFARM-ec0707 with guild address erd1qqqqqqqqqqqqqpgq5lls0pan3ztw0c3m59j2ys6x2pam8kqwhu4q2lcqa2
+2025-09-11 11:57:45,421 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq5lls0pan3ztw0c3m59j2ys6x2pam8kqwhu4q2lcqa2
+2025-09-11 11:57:45,859 - __main__ - INFO : Found unbound token: UTKUNBND-7c89d8 for guild erd1qqqqqqqqqqqqqpgq5lls0pan3ztw0c3m59j2ys6x2pam8kqwhu4q2lcqa2
+2025-09-11 11:57:45,860 - __main__ - INFO : Updated UTKFARM-ec0707: unbound_token = 'UTKUNBND-7c89d8'
+2025-09-11 11:57:45,860 - __main__ - INFO : Processing UTKFARM-fb9f70 with guild address erd1qqqqqqqqqqqqqpgq7n4kg0esys6h4ldh0pnfr59h98qmgepvhu4qztknw9
+2025-09-11 11:57:45,860 - __main__ - INFO : Querying guild address: erd1qqqqqqqqqqqqqpgq7n4kg0esys6h4ldh0pnfr59h98qmgepvhu4qztknw9
+2025-09-11 11:57:46,368 - __main__ - INFO : Found unbound token: UTKUNBND-8f4e5e for guild erd1qqqqqqqqqqqqqpgq7n4kg0esys6h4ldh0pnfr59h98qmgepvhu4qztknw9
+2025-09-11 11:57:46,369 - __main__ - INFO : Updated UTKFARM-fb9f70: unbound_token = 'UTKUNBND-8f4e5e'
+2025-09-11 11:57:46,370 - __main__ - INFO : Successfully updated 28 guild entries

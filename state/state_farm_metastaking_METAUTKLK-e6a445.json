@@ -1,0 +1,13 @@
+{
+  "token": "METAUTKLK-e6a445",
+  "address": "erd1qqqqqqqqqqqqqpgq6zat6jefz9z8n54yag8xmz7jw20vlv3x2jpsxms0sd",
+  "dualYieldTokenId": "4d45544155544b4c4b2d653661343435",
+  "farmTokenId": "5355544b2d626133356633",
+  "lpFarmAddress": "000000000000000005008a4f24e511af24223f7cbe4ad64e849a1c8e35ea5483",
+  "lpFarmTokenId": "55544b5745474c44464c2d303832616563",
+  "lpTokenId": "",
+  "pairAddress": "000000000000000005007fc4262d49ee595e0489a1f4b444f03d5be143b25483",
+  "stakingFarmAddress": "00000000000000000500c65b6dc8f916f3adafbc5cbc59a19e4e445f1ff95483",
+  "stakingTokenId": "55544b2d326638306539",
+  "energyFactoryAddress": ""
+}

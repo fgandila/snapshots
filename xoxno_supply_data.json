@@ -1,0 +1,124 @@
+{
+  "timestamp": "2025-08-28T12:02:28.335447",
+  "contract_address": "erd1qqqqqqqqqqqqqpgqyq9mwxkq7zelkupafta5ah95pw6362j745qsk5mdzw",
+  "total_supply_transactions": 13,
+  "total_supplied_utk": "15195.942828808941662173",
+  "supply_data": [
+    {
+      "address": "erd1asqstw683ffsse0qmqyf9fefjgerpksjhxv4cgwpmth4a53dqseqkdgezz",
+      "UTK_SUPPLIED": "1230.563341862397491043",
+      "tx_hash": "1c86c7504ba1608506a9bf91b533ccfbbd3b3dc3cfa993833f98a0776f05198d",
+      "timestamp": 1756152918,
+      "NFT": [
+        "XLEND-18dc6f-010d",
+        "XLEND-18dc6f-8e"
+      ]
+    },
+    {
+      "address": "erd140pmj7uyvcnsm60crwg02szva9jv9wzrym9wzew8agj5nfzugmyssrrcah",
+      "UTK_SUPPLIED": "0.010423189418826212",
+      "tx_hash": "61b770212608076697bda51c4843b87c3dd323810b073f00f4eb844b9732a1db",
+      "timestamp": 1756055358,
+      "NFT": [
+        "XLEND-18dc6f-01c3",
+        "XLEND-18dc6f-01c5",
+        "XLEND-18dc6f-01c6",
+        "XLEND-18dc6f-01c8",
+        "XLEND-18dc6f-01ca",
+        "XLEND-18dc6f-01d1",
+        "XLEND-18dc6f-01d7"
+      ]
+    },
+    {
+      "address": "erd156svsxumkyaa0ad3nknp6jtwpp7pvygyre39wdapeksfusq0a5wqmrzfqr",
+      "UTK_SUPPLIED": "5006.167980305648441411",
+      "tx_hash": "82d7a2b8773ac770568344729aa366307106bf5171939bc73a31f24b3ec50eae",
+      "timestamp": 1756017342,
+      "NFT": [
+        "XLEND-18dc6f-0220",
+        "XLEND-18dc6f-0221"
+      ]
+    },
+    {
+      "address": "erd14u2ufjkh840gnclgx8c6amvxdvp4xsy4z365z4gna8kejs9785mqa338j8",
+      "UTK_SUPPLIED": "241.151003408717896196",
+      "tx_hash": "ce02ce8198f0bb553d1a9eb3c49fa8843b3e2a0ed80a394259379c8a63a03a08",
+      "timestamp": 1755797394,
+      "NFT": [
+        "XLEND-18dc6f-6c"
+      ]
+    },
+    {
+      "address": "erd1dx35rzj2w273u9m8n22hqr65qkd0szfa5s4avrzrqr6343uug5pstdefnf",
+      "UTK_SUPPLIED": "59.316670598290119624",
+      "tx_hash": "6c2ce8a6c5d98615d46a84aa3f5fc76e17083237c271a2b4a9d982cca91510f6",
+      "timestamp": 1755576762,
+      "NFT": [
+        "XLEND-18dc6f-84"
+      ]
+    },
+    {
+      "address": "erd16ac508uaj26crprvymhtfmwyskke7kdkqnf4mfgnwganarals3hsj84yft",
+      "UTK_SUPPLIED": "86.15829699006013724",
+      "tx_hash": "01fe9e3c98722285ca9b8f16e08c98c047ac5ca2ee2a9d23b0621d13886ecb6d",
+      "timestamp": 1755530772,
+      "NFT": [
+        "XLEND-18dc6f-0163",
+        "XLEND-18dc6f-0168",
+        "XLEND-18dc6f-0169",
+        "XLEND-18dc6f-01b5",
+        "XLEND-18dc6f-01b6",
+        "XLEND-18dc6f-0247"
+      ]
+    },
+    {
+      "address": "erd1pvex05uhf5v3pfldfw28ufzmrmhy7pcnmjue33kk2wz98n6h02pshhu8fd",
+      "UTK_SUPPLIED": "6016.717938916482932469",
+      "tx_hash": "c956145f2aebf373500a982e34195d1786e7c614af645b756b4d0f6d268dc550",
+      "timestamp": 1755285522,
+      "NFT": [
+        "XLEND-18dc6f-0179",
+        "XLEND-18dc6f-017b",
+        "XLEND-18dc6f-01e9",
+        "XLEND-18dc6f-0231"
+      ]
+    },
+    {
+      "address": "erd1shevf8v7dla324zgkg2ysg0yx9m00p5vwt3uph3h7ulyupgespsqx2duzc",
+      "UTK_SUPPLIED": "2045.842439784343641006",
+      "tx_hash": "46249c8aeb1258c08e6a6ae72c0c43ce02c092e595fcc74cf2353e4df3e80d00",
+      "timestamp": 1755126834,
+      "NFT": [
+        "XLEND-18dc6f-0122"
+      ]
+    },
+    {
+      "address": "erd1vc5njry6akklxtakqvv9822d4jca6ldt7rrna8rv2z4p9tky750sq2fw7q",
+      "UTK_SUPPLIED": "500",
+      "tx_hash": "78678c15a8a63714f3f4115607a419117738656735dfd9d3a8363c3ae1b86ffc",
+      "timestamp": 1755020826,
+      "NFT": [
+        "XLEND-18dc6f-0174"
+      ]
+    },
+    {
+      "address": "erd14u2ufjkh840gnclgx8c6amvxdvp4xsy4z365z4gna8kejs9785mqa338j8",
+      "UTK_SUPPLIED": "10",
+      "tx_hash": "6236acec991d35c30ac08587937ef5427de3c41c7a1d8dcd9e778743c586b011",
+      "timestamp": 1755015474,
+      "NFT": [
+        "XLEND-18dc6f-6c"
+      ]
+    },
+    {
+      "address": "erd1lajjpxkfutr5qqq2aj0n8rjek9ufna48ge5uv2q52lnurslv4vys57myla",
+      "UTK_SUPPLIED": "0.012090804335456156",
+      "tx_hash": "037c93b57da3eb491b188c85f88416e312fc4f66a4c8d403c7ee0b1ae513eb25",
+      "timestamp": 1754975970,
+      "NFT": [
+        "XLEND-18dc6f-25",
+        "XLEND-18dc6f-26"
+      ]
+    }
+  ]
+}
